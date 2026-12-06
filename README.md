@@ -5,7 +5,7 @@
 ---
 # 👋 Hi, I'm Krithika!
 
-🎓 Computer Science and Engineering Undergraduate | Aspiring Software Developer
+🎓 Computer Science and Engineering Undergraduate 
 
 Welcome to my **DSA & Problem-Solving Journey!** 🚀
 
